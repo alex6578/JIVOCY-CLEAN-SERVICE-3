@@ -1,0 +1,52 @@
+* {margin:0; padding:0; box-sizing:border-box; font-family:Poppins;}
+body {background:#0b0b0b; color:white;}
+
+/* HEADER */
+header {display:flex; flex-direction:column; align-items:center; padding:15px; background:black;}
+nav {display:flex; flex-wrap:wrap; justify-content:center;}
+nav a {color:white; margin:8px; text-decoration:none; font-size:14px;}
+
+/* HERO */
+.hero {height:70vh; position:relative;}
+.hero img {position:absolute; width:100%; height:100%; object-fit:cover; opacity:0; transition:1s;}
+.hero img.active {opacity:1;}
+.hero-content {background:rgba(0,0,0,0.7); height:100%; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:20px;}
+.hero h2 {color:gold; font-size:1.8em;}
+.btn {background:gold; color:black; padding:12px 25px; border-radius:30px; margin-top:15px; text-decoration:none; font-weight:bold;}
+
+/* SECTIONS */
+.section {padding:40px 15px; text-align:center;}
+.cards, .gallery {display:flex; flex-direction:column; align-items:center; gap:15px;}
+.card {background:#1a1a1a; padding:20px; width:90%; border-radius:15px;}
+.gallery img {width:90%; border-radius:10px; margin:5px 0;}
+
+/* FORMS */
+input, textarea, select {width:90%; padding:12px; margin:8px 0; border-radius:10px; border:none; font-size:16px;}
+button {background:gold; padding:12px 25px; border:none; border-radius:20px; font-weight:bold;}
+
+/* CONTACT */
+.contact-link {color:gold; font-weight:bold; font-size:18px; text-decoration:none;}
+.contact-link:hover {text-decoration:underline;}
+iframe {width:100%; height:250px; border:none; margin-top:15px;}
+
+/* FOOTER */
+footer {background:black; text-align:center; padding:15px;}
+
+/* WHATSAPP */
+.whatsapp {position:fixed; bottom:20px; right:20px; background:#25D366; padding:15px 18px; border-radius:50px; color:white; font-size:20px; text-decoration:none; font-weight:bold; box-shadow:0 4px 8px rgba(0,0,0,0.3); transition:transform 0.2s, box-shadow 0.2s; z-index:1000;}
+.whatsapp:hover {transform:scale(1.1); box-shadow:0 6px 12px rgba(0,0,0,0.4);}
+
+/* ANIMATION */
+.reveal {opacity:0; transform:translateY(40px); transition:1s;}
+.reveal.active {opacity:1; transform:translateY(0);}
+
+/* TABLETTE / DESKTOP */
+@media(min-width:768px){
+  header {flex-direction:row; justify-content:space-between;}
+  nav a {font-size:16px;}
+  .hero h2 {font-size:3em;}
+  .cards, .gallery {flex-direction:row; justify-content:center;}
+  .card, .gallery img {width:250px;}
+  input, textarea, select {width:50%;}
+  iframe {height:350px;}
+}
